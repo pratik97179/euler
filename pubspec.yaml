@@ -1,0 +1,24 @@
+name: math_showcase
+description: Fractals: five interactive chapters in plain language.
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  shaders:
+    - shaders/siegel.frag
+    - shaders/mandelbrot.frag
+    - shaders/julia_inset.frag
+    - shaders/newton.frag
